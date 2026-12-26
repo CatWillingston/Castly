@@ -1,6 +1,6 @@
 # ♜ Castly
 
-A lightweight chess game in your browser.
+Castly is a free browser-based chess game created by Cat Willingston
 
 **Play:** https://castlychess.web.app
 
