@@ -25,4 +25,4 @@ HTML, CSS, JavaScript and Firebase (Hosting, Authentication, Firestore)
 ## Credits
 - Vibecoded by Cat Willingston with help from Claude
 - Inspired by Chess.com
-- Grandmaster level uses [Stockfish.js](https://github.com/nmrugg/stockfish.js) (GPLv3)
+- Grandmaster difficulty: [Stockfish.js](https://github.com/nmrugg/stockfish.js) (GPLv3)
