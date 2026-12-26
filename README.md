@@ -13,7 +13,7 @@ A lightweight chess game in your browser.
 
 👤- Accounts, guest mode, usernames and profile pictures
 
-📊 - Board and site themes, daily quotes
+🎨 - Board and site themes, daily quotes
 
 📊 - Move comments and statistics
 
