@@ -4,7 +4,7 @@ Castly is a free browser-based chess game created by Cat Willingston
 
 **Play:** https://castlychess.web.app
 
-**APK:** https://github.com/CatWillingston/Castly-APK/releases/tag/APK
+**APK:** https://github.com/CatWillingston/Castly-APK
 
 ## Features
 🤖 - Six bot levels, from Easy to Grandmaster
