@@ -30,4 +30,5 @@ HTML, CSS, JavaScript and Firebase (Hosting, Authentication, Firestore)
 - Grandmaster difficulty: [Stockfish.js](https://github.com/nmrugg/stockfish.js) (GPLv3)
 
 —————————
+
 The html file is free to be edited and make custom versions!
